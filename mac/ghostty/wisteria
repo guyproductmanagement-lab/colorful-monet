@@ -1,0 +1,23 @@
+# Wisteria: Ghostty theme for Claude Code sessions.
+# Generated from palette.json. Soft dark: lavender blooms on near-black.
+background = #0f0e14
+foreground = #ece8f2
+cursor-color = #b9a2e8
+selection-background = #2e2a40
+selection-foreground = #ffffff
+palette = 0=#0a0a0f
+palette = 1=#e57f93
+palette = 2=#93cfa0
+palette = 3=#e6d08c
+palette = 4=#8fb0ea
+palette = 5=#b9a2e8
+palette = 6=#82c8cf
+palette = 7=#dad6e4
+palette = 8=#2e2a40
+palette = 9=#ef9fae
+palette = 10=#b4e0bd
+palette = 11=#f0e0ae
+palette = 12=#b0c8f2
+palette = 13=#d0c0f2
+palette = 14=#a5dbe0
+palette = 15=#f6f4fa

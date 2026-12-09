@@ -1,0 +1,32 @@
+# Neon Light
+[colors.primary]
+background = "#fbf8ff"
+foreground = "#1a1230"
+
+[colors.cursor]
+cursor = "#d6008f"
+text = "#fbf8ff"
+
+[colors.selection]
+background = "#e6dcff"
+text = "#1a1230"
+
+[colors.normal]
+black = "#1a1230"
+red = "#d0103f"
+green = "#0a8000"
+yellow = "#8f6800"
+blue = "#0057d6"
+magenta = "#c2009c"
+cyan = "#007b88"
+white = "#5b5277"
+
+[colors.bright]
+black = "#e6dcff"
+red = "#b8003c"
+green = "#087000"
+yellow = "#7a5900"
+blue = "#1a3fd6"
+magenta = "#9c1ad6"
+cyan = "#006b78"
+white = "#2a2140"

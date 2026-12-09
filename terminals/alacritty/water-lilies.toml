@@ -1,0 +1,32 @@
+# Water Lilies
+[colors.primary]
+background = "#1a2a2f"
+foreground = "#ece8f2"
+
+[colors.cursor]
+cursor = "#e9a3c0"
+text = "#1a2a2f"
+
+[colors.selection]
+background = "#2f4a52"
+text = "#ffffff"
+
+[colors.normal]
+black = "#142024"
+red = "#e3797f"
+green = "#94c99b"
+yellow = "#e8cf86"
+blue = "#82aee0"
+magenta = "#d79bd0"
+cyan = "#7fc9c4"
+white = "#dcd8e6"
+
+[colors.bright]
+black = "#2f4a52"
+red = "#f0979b"
+green = "#b2dcb5"
+yellow = "#f2e0a6"
+blue = "#a5c6ec"
+magenta = "#e6b8e0"
+cyan = "#a3dcd7"
+white = "#f6f3fa"

@@ -1,0 +1,32 @@
+# Rouen Cathedral
+[colors.primary]
+background = "#24292e"
+foreground = "#f0f0f5"
+
+[colors.cursor]
+cursor = "#f07ae0"
+text = "#24292e"
+
+[colors.selection]
+background = "#403a63"
+text = "#ffffff"
+
+[colors.normal]
+black = "#1b1f23"
+red = "#ff6b7a"
+green = "#6ee38a"
+yellow = "#ffd866"
+blue = "#64b5ff"
+magenta = "#f07ae0"
+cyan = "#4fe0e8"
+white = "#e6e6ee"
+
+[colors.bright]
+black = "#403a63"
+red = "#ff8f9b"
+green = "#94f0a8"
+yellow = "#ffe594"
+blue = "#8cc8ff"
+magenta = "#f6a0ec"
+cyan = "#85eef2"
+white = "#ffffff"

@@ -1,0 +1,23 @@
+# Poppies: Ghostty theme for Claude Code sessions.
+# Generated from palette.json. Soft dark: dusk meadow, red poppies, wheat.
+background = #20261f
+foreground = #eeeadf
+cursor-color = #e5604c
+selection-background = #3c4636
+selection-foreground = #ffffff
+palette = 0=#171c16
+palette = 1=#ea6a55
+palette = 2=#a6c97f
+palette = 3=#e9cf7c
+palette = 4=#8fb2dc
+palette = 5=#cf98c4
+palette = 6=#86c2b0
+palette = 7=#dad5c8
+palette = 8=#3c4636
+palette = 9=#ee8676
+palette = 10=#c1dca2
+palette = 11=#f2dea3
+palette = 12=#afc9e8
+palette = 13=#e0b6d8
+palette = 14=#a9d6c7
+palette = 15=#f7f4ec

@@ -1,0 +1,32 @@
+# Neon
+[colors.primary]
+background = "#000000"
+foreground = "#f5f5ff"
+
+[colors.cursor]
+cursor = "#ff2bd6"
+text = "#000000"
+
+[colors.selection]
+background = "#3d2f63"
+text = "#ffffff"
+
+[colors.normal]
+black = "#000000"
+red = "#ff3b5c"
+green = "#39ff14"
+yellow = "#ffe600"
+blue = "#2e9bff"
+magenta = "#ff2bd6"
+cyan = "#00f0ff"
+white = "#f2f2ff"
+
+[colors.bright]
+black = "#3d2f63"
+red = "#ff6b85"
+green = "#8aff6b"
+yellow = "#fff95c"
+blue = "#6cc4ff"
+magenta = "#ff7af0"
+cyan = "#6dffff"
+white = "#ffffff"

@@ -1,0 +1,32 @@
+# Impression Sunrise
+[colors.primary]
+background = "#1e2433"
+foreground = "#e9e6ef"
+
+[colors.cursor]
+cursor = "#f3955c"
+text = "#1e2433"
+
+[colors.selection]
+background = "#3a3550"
+text = "#ffffff"
+
+[colors.normal]
+black = "#151a26"
+red = "#ee7d62"
+green = "#9cc4a0"
+yellow = "#f2b867"
+blue = "#7f9fcf"
+magenta = "#c49ad6"
+cyan = "#78b9c9"
+white = "#d8d4e0"
+
+[colors.bright]
+black = "#3a3550"
+red = "#f59d85"
+green = "#b9d8bc"
+yellow = "#f7cf92"
+blue = "#a2bbe0"
+magenta = "#d8b8e6"
+cyan = "#9fd0dc"
+white = "#f5f2f8"

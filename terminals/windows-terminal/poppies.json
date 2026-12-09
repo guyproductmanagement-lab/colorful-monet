@@ -1,0 +1,23 @@
+{
+    "name": "Poppies",
+    "background": "#20261f",
+    "foreground": "#eeeadf",
+    "cursorColor": "#e5604c",
+    "selectionBackground": "#3c4636",
+    "black": "#171c16",
+    "red": "#ea6a55",
+    "green": "#a6c97f",
+    "yellow": "#e9cf7c",
+    "blue": "#8fb2dc",
+    "purple": "#cf98c4",
+    "cyan": "#86c2b0",
+    "white": "#dad5c8",
+    "brightBlack": "#3c4636",
+    "brightRed": "#ee8676",
+    "brightGreen": "#c1dca2",
+    "brightYellow": "#f2dea3",
+    "brightBlue": "#afc9e8",
+    "brightPurple": "#e0b6d8",
+    "brightCyan": "#a9d6c7",
+    "brightWhite": "#f7f4ec"
+}

@@ -1,0 +1,32 @@
+# Giverny
+[colors.primary]
+background = "#f7f3ea"
+foreground = "#2b2a35"
+
+[colors.cursor]
+cursor = "#b5577a"
+text = "#f7f3ea"
+
+[colors.selection]
+background = "#e4dcef"
+text = "#2b2a35"
+
+[colors.normal]
+black = "#2b2a35"
+red = "#b0413e"
+green = "#3f7a43"
+yellow = "#8a6514"
+blue = "#2f5f9e"
+magenta = "#8d4a8e"
+cyan = "#2b7470"
+white = "#5d5a6b"
+
+[colors.bright]
+black = "#e4dcef"
+red = "#9a3535"
+green = "#33683a"
+yellow = "#74540f"
+blue = "#284f86"
+magenta = "#763c77"
+cyan = "#235f5c"
+white = "#2b2a35"

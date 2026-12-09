@@ -1,0 +1,32 @@
+# Haystacks
+[colors.primary]
+background = "#1c1714"
+foreground = "#efe8df"
+
+[colors.cursor]
+cursor = "#f0b35e"
+text = "#1c1714"
+
+[colors.selection]
+background = "#3b3029"
+text = "#ffffff"
+
+[colors.normal]
+black = "#14100e"
+red = "#e8806a"
+green = "#a8c98a"
+yellow = "#f0c26a"
+blue = "#8eaedb"
+magenta = "#d49ac4"
+cyan = "#8cc4bc"
+white = "#ddd4c8"
+
+[colors.bright]
+black = "#3b3029"
+red = "#f0a08c"
+green = "#c4dcae"
+yellow = "#f6d692"
+blue = "#aec6e8"
+magenta = "#e4b8d8"
+cyan = "#ace0d6"
+white = "#f8f4ee"

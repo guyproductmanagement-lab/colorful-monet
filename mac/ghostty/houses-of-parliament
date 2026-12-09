@@ -1,0 +1,23 @@
+# Houses of Parliament: Ghostty theme for Claude Code sessions.
+# Generated from palette.json. Soft dark: sunset through fog over the Thames.
+background = #0e0d12
+foreground = #ebe7ef
+cursor-color = #f08a5d
+selection-background = #2c2638
+selection-foreground = #ffffff
+palette = 0=#0a090d
+palette = 1=#ec7a62
+palette = 2=#9cc7a4
+palette = 3=#f2b46a
+palette = 4=#8aa3d6
+palette = 5=#c69ad8
+palette = 6=#7fbfc6
+palette = 7=#d9d4e0
+palette = 8=#2c2638
+palette = 9=#f39b86
+palette = 10=#bbdcc1
+palette = 11=#f7cd96
+palette = 12=#abbde6
+palette = 13=#dbb8e8
+palette = 14=#a2d4da
+palette = 15=#f6f3f9

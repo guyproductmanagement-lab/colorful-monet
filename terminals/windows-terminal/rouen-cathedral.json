@@ -1,0 +1,23 @@
+{
+    "name": "Rouen Cathedral",
+    "background": "#24292e",
+    "foreground": "#f0f0f5",
+    "cursorColor": "#f07ae0",
+    "selectionBackground": "#403a63",
+    "black": "#1b1f23",
+    "red": "#ff6b7a",
+    "green": "#6ee38a",
+    "yellow": "#ffd866",
+    "blue": "#64b5ff",
+    "purple": "#f07ae0",
+    "cyan": "#4fe0e8",
+    "white": "#e6e6ee",
+    "brightBlack": "#403a63",
+    "brightRed": "#ff8f9b",
+    "brightGreen": "#94f0a8",
+    "brightYellow": "#ffe594",
+    "brightBlue": "#8cc8ff",
+    "brightPurple": "#f6a0ec",
+    "brightCyan": "#85eef2",
+    "brightWhite": "#ffffff"
+}

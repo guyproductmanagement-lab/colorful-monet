@@ -1,0 +1,32 @@
+# Poppies
+[colors.primary]
+background = "#20261f"
+foreground = "#eeeadf"
+
+[colors.cursor]
+cursor = "#e5604c"
+text = "#20261f"
+
+[colors.selection]
+background = "#3c4636"
+text = "#ffffff"
+
+[colors.normal]
+black = "#171c16"
+red = "#ea6a55"
+green = "#a6c97f"
+yellow = "#e9cf7c"
+blue = "#8fb2dc"
+magenta = "#cf98c4"
+cyan = "#86c2b0"
+white = "#dad5c8"
+
+[colors.bright]
+black = "#3c4636"
+red = "#ee8676"
+green = "#c1dca2"
+yellow = "#f2dea3"
+blue = "#afc9e8"
+magenta = "#e0b6d8"
+cyan = "#a9d6c7"
+white = "#f7f4ec"

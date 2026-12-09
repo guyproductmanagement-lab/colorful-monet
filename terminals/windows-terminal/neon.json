@@ -1,0 +1,23 @@
+{
+    "name": "Neon",
+    "background": "#000000",
+    "foreground": "#f5f5ff",
+    "cursorColor": "#ff2bd6",
+    "selectionBackground": "#3d2f63",
+    "black": "#000000",
+    "red": "#ff3b5c",
+    "green": "#39ff14",
+    "yellow": "#ffe600",
+    "blue": "#2e9bff",
+    "purple": "#ff2bd6",
+    "cyan": "#00f0ff",
+    "white": "#f2f2ff",
+    "brightBlack": "#3d2f63",
+    "brightRed": "#ff6b85",
+    "brightGreen": "#8aff6b",
+    "brightYellow": "#fff95c",
+    "brightBlue": "#6cc4ff",
+    "brightPurple": "#ff7af0",
+    "brightCyan": "#6dffff",
+    "brightWhite": "#ffffff"
+}

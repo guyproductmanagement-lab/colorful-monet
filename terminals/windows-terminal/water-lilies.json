@@ -1,0 +1,23 @@
+{
+    "name": "Water Lilies",
+    "background": "#1a2a2f",
+    "foreground": "#ece8f2",
+    "cursorColor": "#e9a3c0",
+    "selectionBackground": "#2f4a52",
+    "black": "#142024",
+    "red": "#e3797f",
+    "green": "#94c99b",
+    "yellow": "#e8cf86",
+    "blue": "#82aee0",
+    "purple": "#d79bd0",
+    "cyan": "#7fc9c4",
+    "white": "#dcd8e6",
+    "brightBlack": "#2f4a52",
+    "brightRed": "#f0979b",
+    "brightGreen": "#b2dcb5",
+    "brightYellow": "#f2e0a6",
+    "brightBlue": "#a5c6ec",
+    "brightPurple": "#e6b8e0",
+    "brightCyan": "#a3dcd7",
+    "brightWhite": "#f6f3fa"
+}

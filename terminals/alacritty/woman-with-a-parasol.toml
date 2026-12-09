@@ -1,0 +1,32 @@
+# Woman with a Parasol
+[colors.primary]
+background = "#f3f7fb"
+foreground = "#1f2a3a"
+
+[colors.cursor]
+cursor = "#2f6db0"
+text = "#f3f7fb"
+
+[colors.selection]
+background = "#dbe7f5"
+text = "#1f2a3a"
+
+[colors.normal]
+black = "#1f2a3a"
+red = "#b23f45"
+green = "#3a7a3e"
+yellow = "#86650f"
+blue = "#2a5fa8"
+magenta = "#86488f"
+cyan = "#20727a"
+white = "#596273"
+
+[colors.bright]
+black = "#dbe7f5"
+red = "#9a3238"
+green = "#306a34"
+yellow = "#70540c"
+blue = "#234f8f"
+magenta = "#713c79"
+cyan = "#1b6168"
+white = "#1f2a3a"

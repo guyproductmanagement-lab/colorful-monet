@@ -1,0 +1,32 @@
+# Japanese Footbridge
+[colors.primary]
+background = "#0c120f"
+foreground = "#e8eee9"
+
+[colors.cursor]
+cursor = "#e79ab8"
+text = "#0c120f"
+
+[colors.selection]
+background = "#243a2e"
+text = "#ffffff"
+
+[colors.normal]
+black = "#080d0a"
+red = "#e57c7c"
+green = "#8fd19a"
+yellow = "#e2cf7e"
+blue = "#86b2dc"
+magenta = "#e09ac0"
+cyan = "#7cc8b8"
+white = "#d6ded8"
+
+[colors.bright]
+black = "#243a2e"
+red = "#ef9c9c"
+green = "#b0e2b8"
+yellow = "#eee0a2"
+blue = "#a8c8ea"
+magenta = "#ecb8d4"
+cyan = "#a0dccf"
+white = "#f3f7f4"

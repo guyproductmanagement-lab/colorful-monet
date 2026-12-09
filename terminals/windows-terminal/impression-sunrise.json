@@ -1,0 +1,23 @@
+{
+    "name": "Impression Sunrise",
+    "background": "#1e2433",
+    "foreground": "#e9e6ef",
+    "cursorColor": "#f3955c",
+    "selectionBackground": "#3a3550",
+    "black": "#151a26",
+    "red": "#ee7d62",
+    "green": "#9cc4a0",
+    "yellow": "#f2b867",
+    "blue": "#7f9fcf",
+    "purple": "#c49ad6",
+    "cyan": "#78b9c9",
+    "white": "#d8d4e0",
+    "brightBlack": "#3a3550",
+    "brightRed": "#f59d85",
+    "brightGreen": "#b9d8bc",
+    "brightYellow": "#f7cf92",
+    "brightBlue": "#a2bbe0",
+    "brightPurple": "#d8b8e6",
+    "brightCyan": "#9fd0dc",
+    "brightWhite": "#f5f2f8"
+}

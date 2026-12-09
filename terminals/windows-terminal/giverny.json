@@ -1,0 +1,23 @@
+{
+    "name": "Giverny",
+    "background": "#f7f3ea",
+    "foreground": "#2b2a35",
+    "cursorColor": "#b5577a",
+    "selectionBackground": "#e4dcef",
+    "black": "#2b2a35",
+    "red": "#b0413e",
+    "green": "#3f7a43",
+    "yellow": "#8a6514",
+    "blue": "#2f5f9e",
+    "purple": "#8d4a8e",
+    "cyan": "#2b7470",
+    "white": "#5d5a6b",
+    "brightBlack": "#e4dcef",
+    "brightRed": "#9a3535",
+    "brightGreen": "#33683a",
+    "brightYellow": "#74540f",
+    "brightBlue": "#284f86",
+    "brightPurple": "#763c77",
+    "brightCyan": "#235f5c",
+    "brightWhite": "#2b2a35"
+}

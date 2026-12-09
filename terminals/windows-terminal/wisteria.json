@@ -1,0 +1,23 @@
+{
+    "name": "Wisteria",
+    "background": "#0f0e14",
+    "foreground": "#ece8f2",
+    "cursorColor": "#b9a2e8",
+    "selectionBackground": "#2e2a40",
+    "black": "#0a0a0f",
+    "red": "#e57f93",
+    "green": "#93cfa0",
+    "yellow": "#e6d08c",
+    "blue": "#8fb0ea",
+    "purple": "#b9a2e8",
+    "cyan": "#82c8cf",
+    "white": "#dad6e4",
+    "brightBlack": "#2e2a40",
+    "brightRed": "#ef9fae",
+    "brightGreen": "#b4e0bd",
+    "brightYellow": "#f0e0ae",
+    "brightBlue": "#b0c8f2",
+    "brightPurple": "#d0c0f2",
+    "brightCyan": "#a5dbe0",
+    "brightWhite": "#f6f4fa"
+}

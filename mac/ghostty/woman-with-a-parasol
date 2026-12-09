@@ -1,0 +1,23 @@
+# Woman with a Parasol: Ghostty theme for Claude Code sessions.
+# Generated from palette.json. Soft light: bright sky, wind, green hill.
+background = #f3f7fb
+foreground = #1f2a3a
+cursor-color = #2f6db0
+selection-background = #dbe7f5
+selection-foreground = #1f2a3a
+palette = 0=#1f2a3a
+palette = 1=#b23f45
+palette = 2=#3a7a3e
+palette = 3=#86650f
+palette = 4=#2a5fa8
+palette = 5=#86488f
+palette = 6=#20727a
+palette = 7=#596273
+palette = 8=#dbe7f5
+palette = 9=#9a3238
+palette = 10=#306a34
+palette = 11=#70540c
+palette = 12=#234f8f
+palette = 13=#713c79
+palette = 14=#1b6168
+palette = 15=#1f2a3a

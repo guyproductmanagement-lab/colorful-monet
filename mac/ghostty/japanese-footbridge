@@ -1,0 +1,23 @@
+# Japanese Footbridge: Ghostty theme for Claude Code sessions.
+# Generated from palette.json. Soft dark: green shade, pond, pink lilies.
+background = #0c120f
+foreground = #e8eee9
+cursor-color = #e79ab8
+selection-background = #243a2e
+selection-foreground = #ffffff
+palette = 0=#080d0a
+palette = 1=#e57c7c
+palette = 2=#8fd19a
+palette = 3=#e2cf7e
+palette = 4=#86b2dc
+palette = 5=#e09ac0
+palette = 6=#7cc8b8
+palette = 7=#d6ded8
+palette = 8=#243a2e
+palette = 9=#ef9c9c
+palette = 10=#b0e2b8
+palette = 11=#eee0a2
+palette = 12=#a8c8ea
+palette = 13=#ecb8d4
+palette = 14=#a0dccf
+palette = 15=#f3f7f4

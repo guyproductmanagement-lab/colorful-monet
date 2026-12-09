@@ -1,0 +1,32 @@
+# Wisteria
+[colors.primary]
+background = "#0f0e14"
+foreground = "#ece8f2"
+
+[colors.cursor]
+cursor = "#b9a2e8"
+text = "#0f0e14"
+
+[colors.selection]
+background = "#2e2a40"
+text = "#ffffff"
+
+[colors.normal]
+black = "#0a0a0f"
+red = "#e57f93"
+green = "#93cfa0"
+yellow = "#e6d08c"
+blue = "#8fb0ea"
+magenta = "#b9a2e8"
+cyan = "#82c8cf"
+white = "#dad6e4"
+
+[colors.bright]
+black = "#2e2a40"
+red = "#ef9fae"
+green = "#b4e0bd"
+yellow = "#f0e0ae"
+blue = "#b0c8f2"
+magenta = "#d0c0f2"
+cyan = "#a5dbe0"
+white = "#f6f4fa"

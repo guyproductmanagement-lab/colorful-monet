@@ -1,0 +1,23 @@
+{
+    "name": "Japanese Footbridge",
+    "background": "#0c120f",
+    "foreground": "#e8eee9",
+    "cursorColor": "#e79ab8",
+    "selectionBackground": "#243a2e",
+    "black": "#080d0a",
+    "red": "#e57c7c",
+    "green": "#8fd19a",
+    "yellow": "#e2cf7e",
+    "blue": "#86b2dc",
+    "purple": "#e09ac0",
+    "cyan": "#7cc8b8",
+    "white": "#d6ded8",
+    "brightBlack": "#243a2e",
+    "brightRed": "#ef9c9c",
+    "brightGreen": "#b0e2b8",
+    "brightYellow": "#eee0a2",
+    "brightBlue": "#a8c8ea",
+    "brightPurple": "#ecb8d4",
+    "brightCyan": "#a0dccf",
+    "brightWhite": "#f3f7f4"
+}

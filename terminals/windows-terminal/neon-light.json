@@ -1,0 +1,23 @@
+{
+    "name": "Neon Light",
+    "background": "#fbf8ff",
+    "foreground": "#1a1230",
+    "cursorColor": "#d6008f",
+    "selectionBackground": "#e6dcff",
+    "black": "#1a1230",
+    "red": "#d0103f",
+    "green": "#0a8000",
+    "yellow": "#8f6800",
+    "blue": "#0057d6",
+    "purple": "#c2009c",
+    "cyan": "#007b88",
+    "white": "#5b5277",
+    "brightBlack": "#e6dcff",
+    "brightRed": "#b8003c",
+    "brightGreen": "#087000",
+    "brightYellow": "#7a5900",
+    "brightBlue": "#1a3fd6",
+    "brightPurple": "#9c1ad6",
+    "brightCyan": "#006b78",
+    "brightWhite": "#2a2140"
+}

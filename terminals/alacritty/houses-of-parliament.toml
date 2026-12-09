@@ -1,0 +1,32 @@
+# Houses of Parliament
+[colors.primary]
+background = "#0e0d12"
+foreground = "#ebe7ef"
+
+[colors.cursor]
+cursor = "#f08a5d"
+text = "#0e0d12"
+
+[colors.selection]
+background = "#2c2638"
+text = "#ffffff"
+
+[colors.normal]
+black = "#0a090d"
+red = "#ec7a62"
+green = "#9cc7a4"
+yellow = "#f2b46a"
+blue = "#8aa3d6"
+magenta = "#c69ad8"
+cyan = "#7fbfc6"
+white = "#d9d4e0"
+
+[colors.bright]
+black = "#2c2638"
+red = "#f39b86"
+green = "#bbdcc1"
+yellow = "#f7cd96"
+blue = "#abbde6"
+magenta = "#dbb8e8"
+cyan = "#a2d4da"
+white = "#f6f3f9"
