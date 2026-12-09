@@ -44,6 +44,8 @@ The mod works with any terminal colors. For the full look, set a palette in your
 - wmux on Windows: [windows/README.md](windows/README.md)
 - Windows Terminal, iTerm2, VS Code, kitty, Alacritty: [terminals/README.md](terminals/README.md)
 
+Your terminal isn't here? [Open an issue](https://github.com/guyproductmanagement-lab/colorful-monet/issues) and I'll add it, or ask Claude: "set up my terminal with the Rouen Cathedral palette from colorful-monet's palette.json".
+
 ## More
 
 - The reply style the mod adds: [reply-style.md](reply-style.md)
